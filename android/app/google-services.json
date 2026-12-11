@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "681852036553",
+    "project_id": "kasir-1b6c2",
+    "storage_bucket": "kasir-1b6c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681852036553:android:01f467096b410d6b943418",
+        "android_client_info": {
+          "package_name": "com.example.moondor_kasir_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681852036553-ea1vllk7o5orsm8g1dqmiskcuq2ieedd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2_Tsy6LokFbI-fyPL3-crVzFah_J21NM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681852036553-ea1vllk7o5orsm8g1dqmiskcuq2ieedd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681852036553:android:1b07095eb122672a943418",
+        "android_client_info": {
+          "package_name": "com.kelompok1.kasir_umkm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681852036553-ea1vllk7o5orsm8g1dqmiskcuq2ieedd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2_Tsy6LokFbI-fyPL3-crVzFah_J21NM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681852036553-ea1vllk7o5orsm8g1dqmiskcuq2ieedd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
